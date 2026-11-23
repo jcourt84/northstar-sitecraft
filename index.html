@@ -954,6 +954,32 @@
     }
 }
 
+
+/* Introductory pricing details */
+.pricing-offer {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 13px 20px;
+    text-align: center;
+    color: #142b40;
+    background: #fff8e8;
+    border: 1px solid #e7d2a2;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+.pricing-original {
+    color: #84909b;
+    font-size: 21px;
+    font-weight: 500;
+    margin-right: 8px;
+    white-space: nowrap;
+}
+@media (max-width: 600px) {
+    .pricing-amount { font-size: 34px; }
+    .pricing-original { font-size: 19px; }
+}
+
     </style>
 </head>
 
@@ -1146,6 +1172,8 @@
             </p>
         </div>
 
+        <p class="pricing-offer">Introductory pricing for our first five paying clients. Limited availability.</p>
+
         <div class="pricing-grid">
 
             <!-- STARTER PACKAGE -->
@@ -1157,7 +1185,7 @@
                 <h3>Starter Website</h3>
 
                 <div class="pricing-amount">
-                    $299 <span>one-time</span>
+                    <del class="pricing-original">$299</del> $199 <span>one-time</span>
                 </div>
 
                 <p class="pricing-description">
@@ -1195,7 +1223,7 @@
                 <h3>Professional Website</h3>
 
                 <div class="pricing-amount">
-                    $599 <span>one-time</span>
+                    <del class="pricing-original">$599</del> $399 <span>one-time</span>
                 </div>
 
                 <p class="pricing-description">
@@ -1205,7 +1233,7 @@
 
                 <ul class="pricing-features">
                     <li>Everything in Starter</li>
-                    <li>Up to 5 website pages</li>
+                    <li>Up to 4 website pages</li>
                     <li>Custom branding and styling</li>
                     <li>Interactive photo gallery</li>
                     <li>Contact or quote request form</li>
@@ -1230,7 +1258,7 @@
                 <h3>Premium Website</h3>
 
                 <div class="pricing-amount">
-                    $999+ <span>one-time</span>
+                    <del class="pricing-original">$999+</del> $699+ <span>one-time</span>
                 </div>
 
                 <p class="pricing-description">
@@ -1240,7 +1268,7 @@
 
                 <ul class="pricing-features">
                     <li>Everything in Professional</li>
-                    <li>Up to 10 website pages</li>
+                    <li>Up to 7 website pages</li>
                     <li>Advanced animations and effects</li>
                     <li>Custom video integration</li>
                     <li>Advanced project galleries</li>
