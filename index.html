@@ -1001,6 +1001,15 @@
 @media(max-width:800px) { .studio-feature { grid-template-columns:1fr; } .studio-copy { padding:25px; } }
 @media(max-width:600px) { .studio-actions { flex-direction:column; align-items:stretch; } .studio-actions .button { margin:0; } .studio-preview { padding:12px; } }
 
+
+/* REIE portfolio brand graphic */
+.reie-project-preview { height:300px; min-height:300px; padding:24px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:#fff; background:linear-gradient(135deg,#20382a,#426b52); }
+.reie-preview-mark { font-family:Manrope,sans-serif; font-weight:800; font-size:clamp(36px,5vw,60px); line-height:1.15; }
+.reie-preview-subtitle { font-size:10px; letter-spacing:2px; font-weight:700; margin:12px 0 20px; }
+.reie-preview-line { font-size:15px; color:#e1eee5; }
+.reie-preview-features { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:20px; }
+.reie-preview-features span { border:1px solid #a3b9a8; padding:5px 10px; border-radius:5px; font-size:12px; }
+@media(max-width:768px) { .reie-project-preview { height:250px; min-height:250px; } }
     </style>
 </head>
 
@@ -1533,6 +1542,25 @@
                rel="noopener noreferrer"
                class="project-link">
                 View Live Website →
+            </a>
+        </div>
+    </div>
+
+    <!-- REAL ESTATE INVESTMENT ENGINE -->
+    <div class="project-card">
+        <div class="reie-project-preview" role="img" aria-label="REIE brand graphic with property research and financial analysis symbols">
+            <span class="reie-preview-mark" aria-hidden="true">⌂ REIE</span>
+            <span class="reie-preview-subtitle">REAL ESTATE INVESTMENT ENGINE</span>
+            <span class="reie-preview-line">Find smarter. Analyze confidently. Buy better.</span>
+            <div class="reie-preview-features" aria-hidden="true"><span>Discover</span><span>Analyze</span><span>Compare</span></div>
+        </div>
+        <div class="project-content">
+            <p class="project-tag">INDEPENDENT PROJECT · REAL ESTATE TECHNOLOGY</p>
+            <h3>Real Estate Investment Engine (REIE)</h3>
+            <p>A custom web application designed to help homebuyers and investors research, evaluate and compare property opportunities. Features customizable search profiles, property mapping, affordability assessments, financial calculators, market research tools and purchase tracking.</p>
+            <a href="https://jcourt84.github.io/reie-platform/"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                View Live Application →
             </a>
         </div>
     </div>
