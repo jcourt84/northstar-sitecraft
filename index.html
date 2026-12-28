@@ -1041,6 +1041,65 @@
         min-height: 0;
     }
 }
+
+/* NorthStar Finance portfolio showcase */
+.portfolio-grid .finance-card {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+}
+.finance-project-preview {
+    min-height: 300px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #f4f8ff;
+    background: radial-gradient(ellipse at 75% 5%, #285685, transparent 60%),
+                linear-gradient(145deg, #0b1c33, #153451);
+}
+.finance-preview-mark {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(26px, 3.5vw, 44px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -.6px;
+}
+.finance-preview-mark span { color: #a3c9ff; font-size: 1.15em; }
+.finance-preview-subtitle {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3.2px;
+    color: #bbd2ef;
+    margin: 7px 0 24px;
+}
+.finance-preview-line { font-size: 15px; color: #d5e3f2; }
+.finance-preview-features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+.finance-preview-features span {
+    border: 1px solid #5b7899;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+    color: #e2edfb;
+}
+.portfolio-grid .finance-card .project-content { justify-content: center; }
+.portfolio-grid .finance-card .project-link { margin-top: 0; }
+@media (max-width: 768px) {
+    .portfolio-grid .finance-card { grid-template-columns: 1fr; }
+    .finance-project-preview { min-height: 250px; padding: 24px 18px; }
+}
     </style>
 </head>
 
@@ -1614,6 +1673,35 @@
             <a href="https://jcourt84.github.io/case-zero/"
                target="_blank" rel="noopener noreferrer" class="project-link">
                 Play Live Game →
+            </a>
+        </div>
+    </article>
+
+
+    <!-- NORTHSTAR FINANCE — PERSONAL FINANCIAL MANAGEMENT -->
+    <article class="project-card finance-card" aria-labelledby="finance-title">
+        <div class="finance-project-preview" role="img"
+             aria-label="NorthStar Finance brand graphic: a private personal finance and budgeting workspace">
+            <div class="finance-preview-mark" aria-hidden="true"><span>✦</span> NorthStar</div>
+            <div class="finance-preview-subtitle" aria-hidden="true">FINANCE</div>
+            <div class="finance-preview-line" aria-hidden="true">Make a plan. Stay in control.</div>
+            <div class="finance-preview-features" aria-hidden="true">
+                <span>Track</span><span>Budget</span><span>Plan</span>
+            </div>
+        </div>
+        <div class="project-content">
+            <p class="project-tag">INDEPENDENT PROJECT · PERSONAL FINANCE TECHNOLOGY</p>
+            <h3 id="finance-title">NorthStar Finance</h3>
+            <p>
+                A free, browser-based financial management application for tracking
+                income and expenses, creating budgets, planning savings goals,
+                managing bills and accounts, and exploring debt and cash-flow scenarios.
+                Features customizable dashboards, financial profiles, reports and
+                optional password-encrypted backup exports. No account or bank connection is required.
+            </p>
+            <a href="https://jcourt84.github.io/Northstar-Finance/#dashboard"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                View Live Application →
             </a>
         </div>
     </article>
